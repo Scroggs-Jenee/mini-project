@@ -223,7 +223,7 @@ Social
   letter-spacing: 8px;
 }
 
-.section__image--wrapper {
+.section__description--image--wrapper {
   width: 60%;
   padding: 0 24px;
 }
@@ -281,7 +281,7 @@ footer {
   flex-direction: column;
   align-items: center;
   border-top: 1.5px dashed #cbd5e1;
-  padding: 12px 20 px;
+  padding: 12px 20px;
   border-radius: 20% 20% 0 0;
 }
 
@@ -290,7 +290,7 @@ footer {
 }
 
 .footer__links {
-  margin-bottom: 16;
+  margin-bottom: 16px;
 }
 
 .footer__link {
@@ -322,8 +322,14 @@ SMALLER SCREENS
   }
   
   .course{
-gap: 4px;
+    gap: 4px;
+    margin-left: 16px;
   }
+
+  .course__icon{
+    font-size: 48px;
+  }
+
   .course__title {
     margin-left: 0;
     font-size: 40px;
@@ -349,11 +355,11 @@ gap: 4px;
     flex-direction: column;
   }
 
-  .section__description--wrapper {
+  .section__description--wrapper, .section__description--img--wrapper {
     width: 100%;
   }
 
   input, textarea {
-    width: 400px;
+    width: 100%;
   }
 } 
